@@ -323,6 +323,22 @@ header .brand{color:#fff}
 }
 @media (max-width:520px){.principles,.roadmap{grid-template-columns:1fr}}
 
+/* ---------- in their words (recommendations, quoted word for word from LinkedIn) ---------- */
+.voices.band{padding:70px 0}
+.voices .sec-head p{color:#B8C5D8}
+.voicegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.voice{position:relative;display:flex;flex-direction:column;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:44px 22px 20px}
+.voice::before{content:"\201C";position:absolute;top:2px;left:18px;font-family:var(--f-head);font-weight:700;font-size:3.4rem;line-height:1;color:var(--amber-bright)}
+.voice blockquote{font-size:.95rem;line-height:1.6;color:#E6ECF5;margin-bottom:18px}
+.voice figcaption{margin-top:auto;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;font-family:var(--f-ui)}
+.voice figcaption a{display:block;font-family:var(--f-head);font-weight:600;color:#fff;font-size:.98rem}
+.voice figcaption a:hover{color:var(--amber-bright)}
+.voice .ttl{display:block;font-size:.8rem;color:#B8C5D8;margin-top:2px}
+.voice .rel{display:block;font-family:var(--f-mono);font-size:.7rem;color:var(--amber-bright);margin-top:8px;letter-spacing:.02em}
+.voices .src{font-family:var(--f-ui);font-size:.85rem;color:#B8C5D8;margin-top:22px}
+.voices .src a{color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
+@media (max-width:860px){.voicegrid{grid-template-columns:1fr}}
+
 /* focus visibility */
 a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 </style>
@@ -574,6 +590,36 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
         <p>I configured a new BGP peering session with AMS-IX through MainOne on the edge router, for IPv4 and IPv6.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ IN THEIR WORDS ============ -->
+<section id="voices" class="voices band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">// in their words</span>
+      <h2>What people I've worked with say</h2>
+      <p>Recommendations from my LinkedIn profile, quoted word for word.</p>
+    </div>
+    <div class="voicegrid">
+      <figure class="voice reveal">
+        <blockquote>I thoroughly enjoy working with Peace, she has been a valuable asset to the Network Operations Center team.</blockquote>
+        <figcaption><a href="https://www.linkedin.com/in/adewole-pius-adesina-202a10b4/" target="_blank" rel="noopener">Adewole Pius Adesina</a><span class="ttl">NOC/SOC Engineer, Security Analyst</span><span class="rel">senior colleague in my NOC team at Tizeti</span></figcaption>
+      </figure>
+      <figure class="voice reveal">
+        <blockquote>I had the opportunity to collaborate with Peace Ojehanon on a private project while she is pursuing her master's degree. Peace showcased outstanding analytical and project management skills, playing a crucial role in the project's success. Her commitment, meticulous attention to detail, and effective collaboration made her an essential part of the team. I wholeheartedly recommend Peace for any position that demands strong problem-solving skills and a proactive mindset.</blockquote>
+        <figcaption><a href="https://www.linkedin.com/in/ifeoluwa-kannike-433b26149/" target="_blank" rel="noopener">Ifeoluwa Kannike</a><span class="ttl">Account Onboarding Manager</span><span class="rel">worked with me on a private project during my MSc</span></figcaption>
+      </figure>
+      <figure class="voice reveal">
+        <blockquote>I have watched her over the years demonstrate her proven skill in her previous roles. I wholeheartedly recommend Peace Ojehanon for this position. I am confident that she will become an invaluable addition to your team as this young woman has the skills and maturity to excel.</blockquote>
+        <figcaption><a href="https://www.linkedin.com/in/chijiokemokogwu/" target="_blank" rel="noopener">Chijioke Mokogwu</a><span class="ttl">Deputy Director, IT Infrastructure Engineer and Cloud Engineer, University of Benin</span><span class="rel">my IT supervisor at the University of Benin</span></figcaption>
+      </figure>
+      <figure class="voice reveal">
+        <blockquote>I had the pleasure of working with Peace during my time as an intern at the University of Benin, ICT unit, collaborating on several project teams. She was dedicated to the department's goals and mission. She is someone who enjoys working in a team-based environment, and enjoys assisting other team members when they are overwhelmed with, tasks duty, or project. Peace would be valuable to any team.</blockquote>
+        <figcaption><a href="https://www.linkedin.com/in/osarugue-enehizena/" target="_blank" rel="noopener">Osarugue Enehizena</a><span class="ttl">Software Engineer and Project Leader</span><span class="rel">worked with me on project teams in the University of Benin's ICT unit</span></figcaption>
+      </figure>
+    </div>
+    <p class="src reveal">More on my <a href="https://linkedin.com/in/peace-ojehanon" target="_blank" rel="noopener">LinkedIn profile</a>.</p>
   </div>
 </section>
 
