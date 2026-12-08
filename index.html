@@ -99,7 +99,7 @@ header.scrolled{background:rgba(245,245,241,.82);backdrop-filter:blur(10px);bord
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
 .hero h1{font-size:clamp(2.5rem,6vw,4.2rem);font-weight:700;margin:6px 0 0}
 .hero .tagline{font-family:var(--f-head);font-weight:500;color:var(--ink);font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.35;margin:18px 0 16px;max-width:30ch}
-.hero p.lede{color:var(--muted);max-width:46ch;margin-bottom:26px}
+.hero p.lede{color:var(--muted);max-width:50ch;margin-bottom:26px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
 .statusbar{font-family:var(--f-ui);font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px 18px;border-top:1px solid var(--line);padding-top:18px}
 .statusbar b{color:var(--navy);font-weight:500}
@@ -260,6 +260,69 @@ header .brand{color:#fff}
 .menu-btn span{background:#fff}
 @media (max-width:860px){.navlinks{background:#0E1B31;border-bottom:1px solid rgba(255,255,255,.1)}.navlinks a{border-bottom:1px solid rgba(255,255,255,.08)}}
 
+/* ---------- career portfolio: headline numbers, case studies, leadership, next steps ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 14px}
+.stat{border-left:2px solid var(--amber-bright);padding:2px 0 2px 12px}
+.stat b{display:block;font-family:var(--f-head);font-weight:700;font-size:1.7rem;color:#fff;line-height:1.1;white-space:nowrap}
+.stat b small{font-family:var(--f-ui);font-weight:500;font-size:.68rem;color:#B8C5D8;margin-right:4px;letter-spacing:.02em}
+.stat span{display:block;font-family:var(--f-ui);font-size:.74rem;color:#B8C5D8;line-height:1.4;margin-top:5px}
+.sectors{font-family:var(--f-mono);font-size:.72rem;color:var(--amber-bright);margin:0 0 18px;letter-spacing:.03em}
+.cap{color:var(--muted);font-size:.93rem;margin:-4px 0 14px}
+.casegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.case:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(22,32,43,.08);border-color:var(--navy-soft)}
+.case-body{padding:24px 24px 10px}
+.case .meta{font-family:var(--f-mono);font-size:.72rem;color:var(--amber);margin-bottom:10px;letter-spacing:.02em}
+.case h3{font-size:1.16rem;font-weight:600;margin-bottom:12px;line-height:1.25}
+.case h4{font-family:var(--f-mono);font-size:.68rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-soft);margin:12px 0 3px}
+.case p{font-size:.94rem;color:var(--ink)}
+.case-panel{margin-top:auto;display:flex;align-items:center;gap:16px;padding:16px 24px;color:#fff;background:linear-gradient(135deg,#0E1B31 0%,#1F3864 60%,#15505E 100%)}
+.case-panel b{font-family:var(--f-head);font-weight:700;font-size:1.6rem;color:var(--amber-bright);line-height:1;white-space:nowrap}
+.case-panel b small{font-family:var(--f-ui);font-weight:500;font-size:.7rem;color:#B8C5D8;margin-right:4px}
+.case-panel span{font-family:var(--f-ui);font-size:.82rem;color:#D4DDEB;line-height:1.4}
+.extras{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:20px}
+.extra{background:rgba(255,255,255,.7);border:1px dashed #C7D0E0;border-radius:var(--radius);padding:18px 22px}
+.extra .meta{font-family:var(--f-mono);font-size:.7rem;color:var(--amber);margin-bottom:6px}
+.extra h3{font-size:1rem;font-weight:600;margin-bottom:6px}
+.extra p{font-size:.92rem;color:var(--muted)}
+.lead-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px;margin-bottom:22px}
+.lead-num{border-radius:var(--radius);padding:26px;color:#fff;background:radial-gradient(500px 300px at 100% 0%,rgba(64,190,196,.25),transparent 70%),linear-gradient(135deg,#0E1B31 0%,#1F3864 60%,#15505E 100%)}
+.lead-num b{display:block;font-family:var(--f-head);font-weight:700;font-size:2.6rem;color:var(--amber-bright);line-height:1}
+.lead-num .what{display:block;font-family:var(--f-head);font-weight:500;font-size:1.02rem;margin:10px 0 10px;color:#fff}
+.lead-num p{font-size:.92rem;color:#C9D4E4}
+.lead-acts{display:grid;gap:16px}
+.lead-act{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:11px;padding:18px 20px}
+.lead-act h3{font-size:1rem;font-weight:600;margin-bottom:6px}
+.lead-act p{font-size:.93rem;color:var(--muted)}
+.principles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.principle{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.principle .n{font-family:var(--f-mono);font-size:.74rem;color:var(--amber)}
+.principle h3{font-size:.98rem;font-weight:600;margin:6px 0 6px;line-height:1.25}
+.principle p{font-size:.88rem;color:var(--muted)}
+.sub-h{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-soft);margin:30px 0 12px}
+.roles{display:flex;flex-wrap:wrap;gap:10px}
+.role{font-family:var(--f-ui);font-weight:600;font-size:.9rem;color:var(--navy);background:#fff;border:1.5px solid var(--navy);border-radius:999px;padding:7px 16px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px;position:relative}
+.step .when{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+.step h3{font-size:.98rem;font-weight:600;margin:6px 0 6px;line-height:1.25}
+.step p{font-size:.88rem;color:var(--muted)}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px 20px}
+.day b{font-family:var(--f-head);font-weight:700;font-size:1.9rem;color:var(--amber);line-height:1}
+.day b small{font-family:var(--f-ui);font-size:.72rem;font-weight:500;color:var(--muted);margin-left:4px}
+.day h3{font-size:1rem;font-weight:600;margin:8px 0 6px}
+.day p{font-size:.9rem;color:var(--muted)}
+#work{background-image:radial-gradient(rgba(31,56,100,.075) 1px,transparent 1.2px),radial-gradient(780px 480px at 100% 0%,rgba(64,190,196,.36),transparent 70%),radial-gradient(760px 480px at 0% 100%,rgba(242,166,60,.28),transparent 70%);background-size:22px 22px,100% 100%,100% 100%}
+#leadership{background-image:radial-gradient(rgba(31,56,100,.075) 1px,transparent 1.2px),radial-gradient(760px 480px at 0% 0%,rgba(90,120,200,.30),transparent 70%),radial-gradient(760px 500px at 100% 100%,rgba(242,166,60,.30),transparent 70%);background-size:22px 22px,100% 100%,100% 100%}
+#writing{background-image:radial-gradient(rgba(31,56,100,.075) 1px,transparent 1.2px),radial-gradient(760px 460px at 100% 10%,rgba(64,190,196,.34),transparent 70%);background-size:22px 22px,100% 100%}
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .casegrid,.extras,.lead-grid,.days{grid-template-columns:1fr}
+  .principles,.roadmap{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){.principles,.roadmap{grid-template-columns:1fr}}
+
 /* focus visibility */
 a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 </style>
@@ -273,9 +336,11 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
     <nav class="navlinks" id="nav">
       <a href="#about">about</a>
       <a href="#skills">skills</a>
+      <a href="#work">work</a>
       <a href="#experience">experience</a>
       <a href="#projects">projects</a>
-      <a href="#writing">writing</a>
+      <a href="#leadership">leadership</a>
+      <a href="#next">next steps</a>
       <a href="#contact">contact</a>
     </nav>
   </div>
@@ -292,12 +357,19 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
       <span class="eyebrow">// network operations · data · cloud</span>
       <h1>Peace Ojehanon</h1>
       <p class="tagline">I keep networks, data, and the people who rely on them connected.</p>
-      <p class="lede">IT operations professional working across network engineering, technical support and data, from a Lagos ISP's network operations centre to a Glasgow MSc in Big Data Technologies.</p>
+      <p class="lede">I help teams keep networks and services running, trace faults to their cause, and turn records into reports people can act on.</p>
       <div class="hero-actions">
-        <a href="#projects" class="btn btn--solid">View projects <span class="arw">↗</span></a>
+        <a href="#work" class="btn btn--solid">See my work <span class="arw">↗</span></a>
         <a href="./Peace_Ojehanon_CV.pdf" class="btn" download>Download CV</a>
         <a href="#contact" class="btn">Get in touch</a>
       </div>
+      <div class="stats" aria-label="Headline numbers">
+        <div class="stat"><b><small>around</small>85%</b><span>of critical incidents resolved within SLA</span></div>
+        <div class="stat"><b>25</b><span>sites configured and tested in a 2022 rollout</span></div>
+        <div class="stat"><b>200+</b><span>internal staff given first to third line support</span></div>
+        <div class="stat"><b><small>about</small>60%</b><span>fewer follow-up queries after I rebuilt finance's reports</span></div>
+      </div>
+      <p class="sectors">// internet services · banking · hospitality · public sector</p>
       <div class="statusbar">
         <span><b>Glasgow, UK</b></span><span class="sep">·</span>
         <span>MSc Big Data Technologies</span><span class="sep">·</span>
@@ -320,8 +392,9 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
       <div class="reveal">
         <span class="eyebrow">// about</span>
         <h2 style="font-size:clamp(1.7rem,3.6vw,2.35rem);font-weight:600;margin-bottom:20px">A career built where infrastructure meets people</h2>
-        <p>My work has always come back to one thing: keeping systems, and the people who depend on them, connected. I started out as a fibre splicing and networking intern at the University of Benin's International ICT Centre, ran IT for a state agency and then a revenue-collection firm in Asaba, and spent three years in the network operations centre of a Y Combinator-backed wireless and fibre ISP in Lagos, configuring BGP peering and bringing new base stations online.</p>
-        <p>Since moving to the UK I've completed an MSc in Big Data Technologies, building a rerun-safe audio data pipeline on Google Cloud for my dissertation, while working front-line support roles. Before that, I rewrote and maintained my NOC team's base station setup guides, and in Asaba I tracked demand notices worth over ₦94 million across 25 local government areas, reconciling the notices served against the signed copies the field team brought back.</p>
+        <p>I'm a network operations and IT support professional with an MSc in Big Data Technologies. I spent three years in the 24/7 network operations centre of a Y Combinator-backed wireless and fibre internet provider in Lagos, ran IT for a state agency and then a revenue collection firm in Asaba, and now support customers of a UK bank's personal banking department through Teleperformance.</p>
+        <p>What I'm best at is finding the real cause of a problem, whether it's a routing fault after an upgrade or a report that keeps raising the same questions, and fixing it properly. While I work on it I keep the people affected informed, and afterwards I write down what changed so others can follow it.</p>
+        <p>I started out as a fibre splicing and networking intern at the University of Benin's International ICT Centre. Since moving to Glasgow I've completed my MSc full time while working front desk shifts at a 24/7 hotel, and built a rerun-safe audio data pipeline on Google Cloud for my dissertation.</p>
         <p class="pull">I'm drawn to problems that sit between networks, data and cloud, and I try to leave everything better documented than I found it.</p>
       </div>
       <div class="reveal">
@@ -343,46 +416,162 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
 <section id="skills" class="tint">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">// skills</span>
-      <h2>What I work with</h2>
-      <p>Grouped by domain and backed by the roles and study below.</p>
+      <span class="eyebrow">// what i bring</span>
+      <h2>What I bring</h2>
+      <p>Six things I bring to a team, with the tools behind each, all backed by the work and study below.</p>
     </div>
     <div class="skillgrid">
       <div class="skillcard reveal">
-        <h3>Networking</h3>
+        <h3>Network operations &amp; routing</h3>
+        <p class="cap">24/7 monitoring, OSPF and BGP on MikroTik and Cisco, and new sites brought into service with a standard setup, reachability tests and backups.</p>
         <div class="tags">
           <span class="tag">BGP</span><span class="tag">OSPF</span><span class="tag">VLANs</span><span class="tag">VPNs</span><span class="tag">NAT</span><span class="tag">DHCP</span><span class="tag">DNS</span><span class="tag">IPv4/IPv6</span><span class="tag">MikroTik</span><span class="tag">Cisco</span><span class="tag">Ubiquiti</span><span class="tag">Cambium</span><span class="tag">Fibre splicing</span><span class="tag">P2P wireless</span><span class="tag">NOC monitoring</span>
         </div>
       </div>
       <div class="skillcard reveal">
         <h3>IT support &amp; service management</h3>
+        <p class="cap">First to third line support, faults traced through router and system logs, and tickets worked to SLA in ServiceNow, Jira and Halo.</p>
         <div class="tags">
           <span class="tag">1st to 3rd line</span><span class="tag">Microsoft 365 apps</span><span class="tag">ServiceNow</span><span class="tag">Jira</span><span class="tag">Halo</span><span class="tag">Incident &amp; change process</span><span class="tag">Remote support</span><span class="tag">Asset inventory</span><span class="tag">Device provisioning</span><span class="tag">GDPR</span>
         </div>
       </div>
       <div class="skillcard reveal">
         <h3>Cloud &amp; big data</h3>
+        <p class="cap">Google Cloud at project level, from Cloud Storage and Speech-to-Text to BigQuery, with Databricks and PySpark from my MSc coursework.</p>
         <div class="tags">
           <span class="tag">GCP</span><span class="tag">BigQuery</span><span class="tag">Cloud Storage</span><span class="tag">Speech-to-Text</span><span class="tag">BigQuery ML</span><span class="tag">Colab</span><span class="tag">Databricks (coursework)</span><span class="tag">PySpark (coursework)</span><span class="tag">ETL</span>
         </div>
       </div>
       <div class="skillcard reveal">
         <h3>Data &amp; analytics</h3>
+        <p class="cap">Cleaning, checking and reconciling records in SQL, Excel and Python, and reports rebuilt around the questions their readers actually ask.</p>
         <div class="tags">
           <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">seaborn</span><span class="tag">R</span><span class="tag">ggplot2</span><span class="tag">Excel (pivot tables, lookups, Power Query)</span><span class="tag">TensorFlow</span><span class="tag">CNNs</span><span class="tag">EDA</span><span class="tag">Power BI (course project)</span>
         </div>
       </div>
       <div class="skillcard reveal">
         <h3>Programming</h3>
+        <p class="cap">Python, SQL and R for data work, and PHP and MySQL from the web app I led in my BSc.</p>
         <div class="tags">
           <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">R</span><span class="tag">PHP</span><span class="tag">HTML/CSS</span>
         </div>
       </div>
       <div class="skillcard reveal">
-        <h3>Ways of working</h3>
+        <h3>Communication &amp; documentation</h3>
+        <p class="cap">Weekly KPI and incident reports presented to management, setup guides rewritten and kept current, and clear updates while a fault is being worked.</p>
         <div class="tags">
           <span class="tag">Documentation</span><span class="tag">Setup guides</span><span class="tag">Incident response</span><span class="tag">SLA tracking</span><span class="tag">Stakeholder comms</span><span class="tag">Shift handovers</span><span class="tag">Training delivery</span>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SELECTED WORK ============ -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">// selected work</span>
+      <h2>Selected work</h2>
+      <p>Six pieces of work from my jobs, each told as the challenge, what I did and the outcome.</p>
+    </div>
+    <div class="casegrid">
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">tizeti network limited · troubleshooting</div>
+          <h3>Finding why a site dropped after a fibre upgrade</h3>
+          <h4>Challenge</h4>
+          <p>After a fibre upgrade, a site went down and our equipment controller could not be reached from the edge router. The outage affected a large number of customers.</p>
+          <h4>What I did</h4>
+          <p>I worked with the network operations team and field engineers to gather information and keep everyone informed while I diagnosed it. The IPv6 iBGP session to our transit router was down: the IPv4 gateway had been moved to the new VLAN interface, but the IPv6 gateway had been left pointing at the old one. Once I confirmed the fix with the team, I updated the IPv6 gateway on both routers and corrected the static route to the controller.</p>
+          <h4>Outcome</h4>
+          <p>BGP came back up and the equipment came back online. I wrote up the cause and the fix, and when the same gap turned up after later upgrades, I think the write-up made it quicker to find.</p>
+        </div>
+        <div class="case-panel"><b>2</b><span>routers corrected: the site's edge router and the transit router</span></div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">tizeti network limited · network rollout</div>
+          <h3>Configuring 25 new base station sites</h3>
+          <h4>Challenge</h4>
+          <p>In 2022 the company rolled out new base stations across 25 sites. Each one had to be configured, secured and tested before customers could rely on it.</p>
+          <h4>What I did</h4>
+          <p>My part was the backend configuration and testing on each site. I ran the standard setup script, changed the default credentials, upgraded firmware and configured OSPF, VLANs, NAT, hotspot servers and public IPs, with BGP peering on fibre sites. Then I ran reachability tests and a backup, and checked the site showed in monitoring before documenting it as live.</p>
+          <h4>Outcome</h4>
+          <p>Every site went through the same tested setup. I also rewrote and maintained the team's base station setup guides as devices and processes changed.</p>
+        </div>
+        <div class="case-panel"><b>25</b><span>sites I configured and tested in the 2022 rollout</span></div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">tizeti network limited · data and root cause</div>
+          <h3>Tracing slow-speed complaints to one access point</h3>
+          <h4>Challenge</h4>
+          <p>Customers were complaining about poor throughput, and the tickets on their own didn't show why.</p>
+          <h4>What I did</h4>
+          <p>I grouped the complaints and tickets in our shared ticket sheet by type, site and cause, and saw that every poor-throughput complaint came from one site. Its access point was carrying about 7 Mbps for 35 customers, so I recommended reversing a frequency change there.</p>
+          <h4>Outcome</h4>
+          <p>Once the change was reversed, I was told the complaints had dropped, and I checked the ticket sheet myself to confirm it.</p>
+        </div>
+        <div class="case-panel"><b>35</b><span>customers sharing about 7 Mbps on one access point</span></div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">svl-nig global enterprise · reporting</div>
+          <h3>Rebuilding reports around finance's questions</h3>
+          <h4>Challenge</h4>
+          <p>Finance kept sending the same follow-up questions about our monthly reports, and at times some figures were not accurate.</p>
+          <h4>What I did</h4>
+          <p>I sat with two finance staff and saw the reports followed the database's structure, not their questions: had an area been reconciled, and if not, what was still outstanding? I rebuilt the monthly reports in SQL and Excel around those questions, with plain headings, and checked them with both before use.</p>
+          <h4>Outcome</h4>
+          <p>Within about three months, follow-up queries fell by about 60%.</p>
+        </div>
+        <div class="case-panel"><b><small>about</small>60%</b><span>fewer follow-up queries from finance</span></div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">svl-nig global enterprise · data quality</div>
+          <h3>Checking ₦94 million of demand notices</h3>
+          <h4>Challenge</h4>
+          <p>The firm tracked demand notices worth over ₦94 million across 25 local government areas, and the records had been checked by hand.</p>
+          <h4>What I did</h4>
+          <p>As the only admin of the firm's MySQL database of more than 5,000 demand notice records, I set up automatic checks against the managers' sign-off criteria, first in a spreadsheet, then as saved SQL queries I reran twice a week. I reconciled the notices served against the signed copies the field team brought back, and where they disagreed I spoke to the field team to trace the discrepancy to its cause.</p>
+          <h4>Outcome</h4>
+          <p>A figure could only be signed off once it met the criteria, and records that didn't were flagged automatically.</p>
+        </div>
+        <div class="case-panel"><b>₦94M+</b><span>of demand notices across 25 local government areas</span></div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-body">
+          <div class="meta">tizeti network limited · regulatory reporting</div>
+          <h3>Getting the regulator's availability figures right</h3>
+          <h4>Challenge</h4>
+          <p>Each month the company reported to the Nigerian Communications Commission, and the report needed accurate network availability figures.</p>
+          <h4>What I did</h4>
+          <p>I worked out the availability figures from our weekly reports, and more than once I found and corrected mistakes in the amounts and the final figures before the report went out. When a colleague left in July 2023, I wrote up the monthly timeline the team agreed: everyone told by the 21st, the work done by month end and the report sent by the 3rd.</p>
+          <h4>Outcome</h4>
+          <p>I passed my figures to my manager, who submitted the report, and it went out on time with my figures in it.</p>
+        </div>
+        <div class="case-panel"><b>On time</b><span>with my availability figures in it</span></div>
+      </article>
+
+    </div>
+    <div class="extras">
+      <div class="extra reveal">
+        <div class="meta">teleperformance uk · current role</div>
+        <h3>Customer and technical support for a UK bank</h3>
+        <p>I handle up to 100 calls a day, sometimes more, depending on demand, including calls from vulnerable customers, and flag recurring issues to team leads.</p>
+      </div>
+      <div class="extra reveal">
+        <div class="meta">tizeti network limited · peering</div>
+        <h3>A new BGP peering session with AMS-IX</h3>
+        <p>I configured a new BGP peering session with AMS-IX through MainOne on the edge router, for IPv4 and IPv6.</p>
       </div>
     </div>
   </div>
@@ -508,6 +697,41 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
   </div>
 </section>
 
+<!-- ============ LEADERSHIP ============ -->
+<section id="leadership">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">// leadership</span>
+      <h2>How I lead and grow people</h2>
+      <p>Standing in as team lead, handing work on to others and training the people around me.</p>
+    </div>
+    <div class="lead-grid">
+      <div class="lead-num reveal">
+        <b>4 or 5</b>
+        <span class="what">staff I trained at DESAA</span>
+        <p>I trained them in troubleshooting and security awareness, one to one and as a group, and before I left I spent a week training my replacement.</p>
+      </div>
+      <div class="lead-acts">
+        <div class="lead-act reveal">
+          <h3>Stand-in team lead</h3>
+          <p>When my manager was away I stood in as team lead at Tizeti, reviewing and prioritising the team's open tickets each morning and delegating where it made sense. In one week in June 2023 I coordinated relief access point installations across five sites and presented the weekly report, with 1,310 complaints resolved, to management.</p>
+        </div>
+        <div class="lead-act reveal">
+          <h3>Handing work on</h3>
+          <p>I set up the access point uptime tracking for every base station, deciding what to measure, and by September 2023 had handed its updates to junior team members and was supervising them. After our first Baicells LTE rollout I helped run internal training so the fix could be used at other sites.</p>
+        </div>
+      </div>
+    </div>
+    <div class="sub-h">How I work</div>
+    <div class="principles">
+      <div class="principle reveal"><span class="n">01</span><h3>Find the cause, not just the symptom</h3><p>Grouping tickets by site is how a run of slow-speed complaints led me to one access point.</p></div>
+      <div class="principle reveal"><span class="n">02</span><h3>Keep people informed</h3><p>During outages I pushed our upstream provider for a clear update and corrected customer messages so customers got accurate information.</p></div>
+      <div class="principle reveal"><span class="n">03</span><h3>Check the figures before they go out</h3><p>I corrected mistakes in the regulator's availability figures and checked colleagues' ticket sheet entries against the tickets.</p></div>
+      <div class="principle reveal"><span class="n">04</span><h3>Write it down</h3><p>I rewrote and maintained our setup guides and wrote up the IPv6 outage fix so the next person could follow it.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CERTIFICATIONS ============ -->
 <section id="certs">
   <div class="wrap">
@@ -532,8 +756,36 @@ a:focus-visible,.btn:focus-visible,.menu-btn:focus-visible{outline:3px solid var
   </div>
 </section>
 
+<!-- ============ WHERE I'M HEADING ============ -->
+<section id="next" class="tint">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">// where i'm heading</span>
+      <h2>Where I'm heading</h2>
+      <p>My next step is a role in network operations, IT support or data where I can use both sides of my experience: keeping a service running and making sense of the data behind it. I'm based in Glasgow and open to relocating anywhere in the UK.</p>
+    </div>
+    <div class="sub-h">Roles I'm going for</div>
+    <div class="roles reveal">
+      <span class="role">Network operations engineer</span><span class="role">IT support analyst</span><span class="role">Data analyst</span><span class="role">Cloud and infrastructure support</span>
+    </div>
+    <div class="sub-h">Development roadmap</div>
+    <div class="roadmap">
+      <div class="step reveal"><span class="when">in hand</span><h3>CCNA training, Oracle SQL Certified Expert, BCS</h3><p>The routing, SQL and professional base I already use.</p></div>
+      <div class="step reveal"><span class="when">studying now</span><h3>ITIL 4 Foundation</h3><p>The service management language that IT support and NOC teams work in.</p></div>
+      <div class="step reveal"><span class="when">studying now</span><h3>JNCIA-Junos</h3><p>Juniper routing, alongside the Cisco and MikroTik I already know.</p></div>
+      <div class="step reveal"><span class="when">started</span><h3>Microsoft's AZ-900 learning path</h3><p>Cloud foundations on Azure, next to my Google Cloud project work.</p></div>
+    </div>
+    <div class="sub-h">What you can expect in my first 90 days</div>
+    <div class="days">
+      <div class="day reveal"><b>30<small>days</small></b><h3>Listen and learn</h3><p>Learn the network, the tools and the ticket queue, read the runbooks, and find out what the team and its users need most.</p></div>
+      <div class="day reveal"><b>60<small>days</small></b><h3>Carry my share</h3><p>Work tickets and incidents to SLA on my own, keep my records clean, and note where a guide, report or check is out of date.</p></div>
+      <div class="day reveal"><b>90<small>days</small></b><h3>Improve one thing</h3><p>With the team's agreement, fix one of those gaps, such as a guide, a report or a monitoring check, and write it up for others.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ WRITING ============ -->
-<section id="writing" class="tint">
+<section id="writing">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">// writing</span>
